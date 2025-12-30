@@ -1,0 +1,19 @@
+project_id = "denxyibmfkkyxfuhikly"
+
+[functions.create-user]
+verify_jwt = false
+
+[functions.speech-to-text]
+verify_jwt = false
+
+[functions.text-to-speech]
+verify_jwt = false
+
+[functions.analyze-room-video]
+verify_jwt = false
+
+[functions.inspection-chat]
+verify_jwt = false
+
+[functions.generate-inspection-report]
+verify_jwt = false
